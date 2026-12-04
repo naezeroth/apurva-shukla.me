@@ -1,5 +1,5 @@
 import React from 'react';
-import { graphql } from 'gatsby';
+import { graphql, Link } from 'gatsby';
 import Layout from '../../components/shared/layout';
 import { Header } from '../../components/header/header';
 
@@ -292,6 +292,12 @@ function FlareLanding(props) {
             </a>
           </div>
         </section>
+
+        <p style={{ textAlign: 'center', fontSize: '0.9rem', marginTop: '1.5rem' }}>
+          <Link to="/projects/flare/privacy">Privacy Policy</Link>
+          {' · '}
+          <a href="mailto:hello@apurva-shukla.me?subject=Flare">Support</a>
+        </p>
       </article>
     </Layout>
   );
