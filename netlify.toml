@@ -5,3 +5,10 @@
     [headers.values]
     Access-Control-Allow-Origin = "*"
 
+# Flare's privacy policy moved to the Flare repo (site/privacy/). Keep this:
+# older versions of the app still open the old address.
+[[redirects]]
+  from = "/projects/flare/privacy"
+  to = "https://flare.apurva-shukla.me/privacy/"
+  status = 301
+  force = true
