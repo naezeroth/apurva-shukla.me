@@ -5,3 +5,24 @@
     [headers.values]
     Access-Control-Allow-Origin = "*"
 
+
+# Flare moved to its own site (the flare-rewrite-5-year-anniversary repo, site/).
+# Older versions of the app, and the App Store listing, still link to the
+# privacy policy here, so these must stay.
+[[redirects]]
+  from = "/projects/flare/privacy"
+  to = "https://flare.apurva-shukla.me/privacy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/flare/*"
+  to = "https://flare.apurva-shukla.me/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/flare"
+  to = "https://flare.apurva-shukla.me/"
+  status = 301
+  force = true
