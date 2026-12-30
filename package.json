@@ -71,11 +71,15 @@
   "license": "MIT",
   "main": "n/a",
   "scripts": {
+    "prebuild": "node tools/check-node.js",
     "build": "gatsby build",
+    "predevelop": "node tools/check-node.js",
     "develop": "gatsby develop",
     "format": "prettier --write src/**/*.{js,jsx}",
     "start": "npm run develop",
     "serve": "gatsby serve",
+    "studio": "node tools/studio/server.js",
+    "studio:test": "node --test tools/studio/content.test.js",
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\"",
     "lint": "npx eslint src/* --fix"
   }
